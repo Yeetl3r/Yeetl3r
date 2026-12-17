@@ -1,7 +1,10 @@
-### Abishek V.P.T
-
-B.Tech CSE @ SRMIST '28 focused on adversarial machine learning and RAG pipeline security.
-Building native C++/Python threat-detection tooling, multi-hop graph auditing pipelines, and typed relational backends.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
+    <img alt="Abishek V.P.T (Yeetl3r) terminal profile card" src="./assets/profile-dark.svg" width="100%" />
+  </picture>
+</p>
 
 #### Selected Systems
 
@@ -13,7 +16,4 @@ Building native C++/Python threat-detection tooling, multi-hop graph auditing pi
 
 Additional public work: [**FORENSIQ**](https://github.com/Yeetl3r/FORENSIQ) (5-signal document forgery localization ensemble), [**Sevai-TN**](https://github.com/Yeetl3r/Sevai-TN) (multilingual welfare eligibility engine, 2nd Place Nanohack 2026).
 
-#### Contact
-
-- Email: [vpt.abishek@gmail.com](mailto:vpt.abishek@gmail.com)
-- LinkedIn: [linkedin.com/in/abishek-vpt](https://www.linkedin.com/in/abishek-vpt)
+[vpt.abishek@gmail.com](mailto:vpt.abishek@gmail.com) · [linkedin.com/in/abishek-vpt](https://www.linkedin.com/in/abishek-vpt)
